@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+openai
+sqlalchemy
+psycopg2-binary
+python-dotenv
+feedparser
